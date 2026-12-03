@@ -232,7 +232,7 @@ p.note { display: none; }
 <h2><span class="yellow">庭に紛れ込んできた子犬に薬を飲ませてあげます</span></h2>
 <a href="20261203_00018.jpeg" target="_blank"><img src="20261203_00018.jpeg" alt="サンプル画像" class="responsive-media"></a>
 
-<h2><span class="yellow">元から居るワンちゃんと同じ種類に見えます</span></h2>
+<h2><span class="yellow">紛れ込んできた子犬は、元から居るワンちゃんと同じ種類に見えます</span></h2>
 <a href="20261203_00034.jpeg" target="_blank"><img src="20261203_00034.jpeg" alt="サンプル画像" class="responsive-media"></a>
 
 <h2><span class="yellow">夕方は水曜開催の市場でお買い物</span></h2>
